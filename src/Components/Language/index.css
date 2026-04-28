@@ -1,0 +1,12 @@
+.greeting-image {
+  width: 250px;
+  margin: 15px;
+}
+
+.image {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+}
